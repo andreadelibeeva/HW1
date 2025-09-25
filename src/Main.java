@@ -11,5 +11,6 @@ public class Main {
         double Celsius = (Fahrenheit - 32) * 5/9;
 
         System.out.println("The temperature is " +Celsius);
+        System.out.println("minor change");
     }
 }
